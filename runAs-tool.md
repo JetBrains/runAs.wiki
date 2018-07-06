@@ -1,4 +1,4 @@
-# The _runAs_ tool provides the ability to run a Windows process under a specified Windows user account. 
+The _runAs_ tool provides the ability to run a Windows process under a specified Windows user account. 
 
 ## Command line arguments
 
